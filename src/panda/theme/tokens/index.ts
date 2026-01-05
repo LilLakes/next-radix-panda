@@ -12,15 +12,15 @@ import { durations } from "./durations";
 import { easings } from "./easings";
 
 export const tokens = defineTokens({
-    colors,
-    fonts,
-    lineHeights,
-    borders,
-    zIndex,
-    sizes,
-    fontWeights,
-    letterSpacings,
-    fontSizes,
-    durations,
-    easings
+  colors,
+  fonts,
+  lineHeights,
+  borders,
+  zIndex,
+  sizes,
+  fontWeights,
+  letterSpacings,
+  fontSizes,
+  durations,
+  easings,
 });

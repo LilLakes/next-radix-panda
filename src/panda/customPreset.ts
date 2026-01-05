@@ -6,10 +6,10 @@ import { theme } from "./theme";
 import { globalCss } from "./theme/globalCss";
 
 export const customPreset = definePreset({
-    name: "custom",
-    presets: [pandaPreset],
-    globalCss: globalCss,
-    conditions,
-    utilities,
-    theme,
-})
+  name: "custom",
+  presets: [pandaPreset],
+  globalCss: globalCss,
+  conditions,
+  utilities,
+  theme,
+});

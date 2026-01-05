@@ -8,12 +8,12 @@ import { keyframes } from "./keyframes";
 import { ExtendableTheme } from "@pandacss/types";
 
 export const theme: ExtendableTheme = {
-    extend: {
-        tokens,
-        semanticTokens,
-        breakpoints,
-        textStyles,
-        layerStyles: defineLayerStyles(layerStyles),
-        keyframes
-    }
-}
+  extend: {
+    tokens,
+    semanticTokens,
+    breakpoints,
+    textStyles,
+    layerStyles: defineLayerStyles(layerStyles),
+    keyframes,
+  },
+};
